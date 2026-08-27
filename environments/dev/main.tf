@@ -16,3 +16,4 @@ output "instance_public_ip" {
   description = "Public IP of the dev web server"
 }
 # testing CI/CD pipeline
+# testing CI/CD pipeline
